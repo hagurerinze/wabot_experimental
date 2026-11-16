@@ -1,4 +1,4 @@
-# Yubibot (๑>◡<๑) fork by hagurerinze
+# Yubibot (๑>◡<๑) forked by hagurerinze
 
 Yubibot is a feature-rich, lightweight, and multimodal WhatsApp assistant built with Node.js and `@whiskeysockets/baileys`. It features a unique, shy yet firm persona and a Dual-AI fallback architecture utilizing Groq for lightning-fast text processing and Gemini for advanced vision and backup capabilities.
 
